@@ -1,5 +1,11 @@
 # Azure Integrated HSM Firmware
 
+> [!IMPORTANT]
+> **This repository has been archived.** Azure Integrated HSM firmware is no
+> longer developed or maintained here, and the repository is now read-only.
+> For future releases, follow
+> [Tessera Integrated HSM](https://github.com/TesseraHSM/tessera-sw).
+
 This repository contains the open-source firmware for
 [Azure Integrated HSM](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/securing-azure-infrastructure-with-silicon-innovation/4293834),
 Azure Integrated Hardware Security Module (HSM) designed to be integrated
